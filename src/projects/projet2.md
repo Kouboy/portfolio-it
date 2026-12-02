@@ -3,8 +3,8 @@ layout: training-project.njk
 tags:
 - project
 permalink: projet2.html
-num: '12'
-order: 12
+num: '13'
+order: 13
 slug: projet2
 title: CAO / Windows Deploy
 display: Projet 2 — CAO / Deploy
@@ -34,7 +34,7 @@ facts:
   value: AutoCAD 2027
 - label: STATE
   value: Projet validé
-footer_title: ARCHIVE NODE / TRAINING NOTE 12
+footer_title: ARCHIVE NODE / TRAINING NOTE 13
 footer_joke: Quand le Deployment Summary affiche Success, même le serveur a l’air de sourire un peu.
 prev:
   file: project3.html

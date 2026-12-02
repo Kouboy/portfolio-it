@@ -3,8 +3,8 @@ layout: training-project.njk
 tags:
 - project
 permalink: project3.html
-num: '11'
-order: 11
+num: '12'
+order: 12
 slug: project3
 title: LAN / WLAN Deployment
 display: Projet 3 — LAN / WLAN
@@ -34,7 +34,7 @@ facts:
   value: DHCP · DNS · AAA/RADIUS
 - label: STATE
   value: Projet validé
-footer_title: REVIEWER EYE / TRAINING NOTE 11
+footer_title: REVIEWER EYE / TRAINING NOTE 12
 footer_joke: Le meilleur ping est celui dont on sait exactement pourquoi il répond… ou pourquoi il ne doit pas répondre.
 prev:
   file: projet4.html
