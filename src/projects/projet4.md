@@ -3,8 +3,8 @@ layout: training-project.njk
 tags:
 - project
 permalink: projet4.html
-num: '10'
-order: 10
+num: '11'
+order: 11
 slug: projet4
 title: Windows 11 / FOG Deployment
 display: Projet 4 — Parc / FOG
@@ -33,11 +33,11 @@ facts:
   value: Windows 11 · FOG · Chocolatey
 - label: STATE
   value: Projet validé
-footer_title: REVIEWER EYE / TRAINING NOTE 10
+footer_title: REVIEWER EYE / TRAINING NOTE 11
 footer_joke: 'Une image restaurée ne suffit pas : il faut encore vérifier ce qui démarre, fonctionne et rejoint réellement le domaine.'
 prev:
-  file: archos-gamepad2.html
-  name: Archos GamePad 2
+  file: projet5.html
+  name: Projet 5 — AD / Nextcloud
 next:
   file: project3.html
   name: Projet 3 — LAN / WLAN
